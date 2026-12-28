@@ -1,0 +1,9 @@
+*.class
+out/
+target/
+__pycache__/
+.venv/
+.idea/
+.env
+*.jar
+Vinos.dat
