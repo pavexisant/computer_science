@@ -11,6 +11,20 @@ Projects from my Computer Systems Engineering degree at Instituto Tecnológico d
 - [Veterinary clinic database](databases/veterinary-clinic-schema): 32 related tables, with sample data
 - [Radix sort, step by step](teaching-materials/radix-sort-slides): slides that teach the algorithm
 
+## Featured: Gastremi
+
+![Editing a recipe in Gastremi](java-gui-and-threads/gastremi/screenshot.png)
+
+[Gastremi](java-gui-and-threads/gastremi) is a desktop app to build recipes with real foods and find out whether a person eats what their body needs. It joins Java, a web API, a database and R in one program:
+
+- **API calls:** searches foods in USDA FoodData Central, page by page, and reads the JSON answers.
+- **Mapping:** groups 15 USDA categories in English into five food groups in Spanish, and turns each JSON result into a Java object.
+- **Database:** stores recipes, ingredients and quantities in SQLite, with a search that combines filters.
+- **R from Java:** sends the person's data to an R script that calculates their daily energy and nutrients, and gets the results back.
+- **Charts:** R draws what was eaten next to what is recommended with ggplot2, and the app shows it in a window.
+
+**Built with:** Java 22, Swing, SQLite, R. [See how it works](java-gui-and-threads/gastremi#how-it-works).
+
 ## How this repository is organized
 
 - Each folder is a subject, and each folder inside it is one project. `numerical-methods` is the exception: its programs are directly in the folder.
@@ -61,6 +75,7 @@ Semester 4 (Jan–Jun 2025)
 
 | Project | What it is | Built with |
 |---|---|---|
+| [Gastremi: recipes and nutrition](./java-gui-and-threads/gastremi) | Desktop app that finds foods through a web API, saves recipes in SQLite and uses R to calculate and chart nutrition. | Java 22, Swing, SQLite, R |
 | [Craps](./java-gui-and-threads/craps-game) | Dice game where a thread animates the roll. | Java, Swing |
 | [Animated scene](./java-gui-and-threads/animated-story) | A landscape with moving clouds that can be started, stopped and continued. | Java, Swing |
 | [Several threads, one window](./java-gui-and-threads/multi-thread-window) | Five threads that update the same window at the same time. | Java, Swing |
